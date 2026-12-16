@@ -1,0 +1,50 @@
+Kovadlo
+Copyright (c) 2026 Andrew Chuev (Chuev Research). All rights reserved.
+
+Kovadlo is proprietary software that you may use free of charge on the terms below.
+
+1. Free use
+You may use the Kovadlo application as served by the copyright holder (https://kovadlo.pro), and
+run the Kovadlo MCP server downloaded from https://kovadlo.pro on your own computers, free of
+charge, for personal and commercial purposes, without an account and without limits on the number
+of projects, features or exports. In this license "the Kovadlo application" includes the MCP server.
+You may also keep an unmodified copy of the Kovadlo application, as downloaded from
+https://kovadlo.pro, on your own computers and run it offline for your own use on the same terms,
+as long as you do not make it available to others (see 3 d).
+
+2. Your models
+Models, project files and exported files you create with Kovadlo belong to you. You may use, print,
+sell and distribute them, and the parts printed from them, for any purpose, including commercial
+printing and selling printed parts. The copyright holder claims no rights in them.
+
+3. What is not allowed
+Without the prior written permission of the copyright holder you may not:
+  a) sell, rent, sublicense or otherwise redistribute the Kovadlo application or any part of it,
+     on its own or as part of another product or service;
+  b) embed the Kovadlo application or any part of it in another product, website or service,
+     including in a frame, or host a copy of it;
+  c) copy, modify or create derivative works of the Kovadlo application, except as stated under
+     "Free use" and "LGPL components" or as permitted by applicable law;
+  d) make the Kovadlo application or any copy of it available to others from any address other
+     than https://kovadlo.pro, including as a mirror, a clone under another name or a downloadable
+     offline copy;
+  e) remove or alter copyright notices, the Kovadlo name and logo, or identifying marks embedded in
+     the application.
+Linking to https://kovadlo.pro is allowed.
+
+Third-party software
+Kovadlo includes open-source software under its own licenses, listed with their full texts in
+THIRD_PARTY_NOTICES.txt (served next to the application). Those licenses, not this one, govern
+those components. Nothing in this license restricts rights they grant you.
+
+LGPL components
+Kovadlo uses OpenCascade (replicad-opencascadejs, LGPL-2.1-only) and PlaneGCS
+(@salusoft89/planegcs, LGPL-2.0-or-later). As section 6 of the GNU Lesser General Public License
+requires, you may modify Kovadlo for your own use in order to replace or modify these libraries,
+and reverse engineer it as far as needed to debug such modifications. Their complete source code
+is available as described in THIRD_PARTY_NOTICES.txt.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

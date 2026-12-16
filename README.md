@@ -4,7 +4,7 @@
 
 **English** · [Українська](README.uk.md) · [Русский](README.ru.md)
 
-[**Open Kovadlo**](https://kovadlo.pro/app/) · [Website](https://kovadlo.pro) · [Changelog](CHANGELOG.md) · version 1.60.10
+[**Open Kovadlo**](https://kovadlo.pro/app/) · [Website](https://kovadlo.pro) · [Changelog](CHANGELOG.md) · version 1.62.0
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/hero-dark.jpg">
@@ -68,7 +68,7 @@ Kovadlo has an MCP server: Claude Code and other MCP clients build models with t
 2. In the folder where your models should live, run:
 
    ```bash
-   claude mcp add kovadlo -- npx -y "https://kovadlo.pro/mcp/kovadlo-mcp-1.60.10.tgz"
+   claude mcp add kovadlo -- npx -y "https://kovadlo.pro/mcp/kovadlo-mcp-1.62.0.tgz"
    ```
 
 3. Start Claude Code in that folder, check the server with `/mcp` and ask for a part, for example: *Make a smartphone stand 70 mm wide, with the back leaning at 70°, a 12 mm front lip and a slot for the charging cable, and export it as STL.*

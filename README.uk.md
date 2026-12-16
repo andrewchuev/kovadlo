@@ -4,7 +4,7 @@
 
 [English](README.md) · **Українська** · [Русский](README.ru.md)
 
-[**Відкрити Kovadlo**](https://kovadlo.pro/app/) · [Сайт](https://kovadlo.pro/uk/) · [Історія змін](CHANGELOG.md) · версія 1.60.9
+[**Відкрити Kovadlo**](https://kovadlo.pro/app/) · [Сайт](https://kovadlo.pro/uk/) · [Історія змін](CHANGELOG.md) · версія 1.60.10
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/hero-dark.jpg">
@@ -21,9 +21,13 @@ Kovadlo - безкоштовний параметричний 3D CAD для ам
 | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-sketch-dark.jpg"><img alt="Ескіз з обмеженнями й розмірами" src="screenshots/step-sketch-light.jpg"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-extrude-dark.jpg"><img alt="Панель видавлювання з полем відстані" src="screenshots/step-extrude-light.jpg"></picture> |
 | **3. Заокруглення.** Заокругліть ребра або зніміть фаску з живим попереднім переглядом. | **4. Оболонка.** Зробіть тіло порожнистим із заданою товщиною стінки. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-fillet-dark.jpg"><img alt="Панель заокруглення з вибраними ребрами" src="screenshots/step-fillet-light.jpg"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-shell-dark.jpg"><img alt="Порожнистий корпус зі стінками 2 мм" src="screenshots/step-shell-light.jpg"></picture> |
-| **5. Стійки й отвори.** Червоним видно, що видалить виріз. | **6. Вирізи під роз'єми.** Накресліть прорізи та виріжте стінку наскрізь. |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-standoffs-dark.jpg"><img alt="Отвори під гвинти, показані червоним поверх стійок" src="screenshots/step-standoffs-light.jpg"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-ports-dark.jpg"><img alt="Корпус із вирізами під роз'єми" src="screenshots/step-ports-light.jpg"></picture> |
-| **7. Кришка.** Друге тіло з вентиляцією та гравірованим написом. | **8. Експорт.** STL або 3MF у міліметрах, готові для слайсера. |
+| **5. Стійки й отвори.** Червоним видно, що видалить виріз. | **6. Ескіз бічних портів.** По прямокутнику на кожен отвір, з шириною та висотою. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-standoffs-dark.jpg"><img alt="Отвори під гвинти, показані червоним поверх стійок" src="screenshots/step-standoffs-light.jpg"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-ports-sketch-dark.jpg"><img alt="Ескіз трьох отворів під порти з розмірами" src="screenshots/step-ports-sketch-light.jpg"></picture> |
+| **7. Виріз крізь стінку.** Extrude з Cut і Through all: червоне показує, що зникне. | **8. Ескіз передніх портів.** Паз під USB-C і два прямокутники під micro-HDMI. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-ports-cut-dark.jpg"><img alt="Отвори під порти, показані червоним крізь бічну стінку" src="screenshots/step-ports-cut-light.jpg"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-front-sketch-dark.jpg"><img alt="Ескіз отворів USB-C і micro-HDMI" src="screenshots/step-front-sketch-light.jpg"></picture> |
+| **9. Вирізаємо їх.** Ще один виріз наскрізь відкриває живлення та відео. | **10. Усі порти відкриті.** Останній ескіз і виріз дають слот для SD-карти. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-front-cut-dark.jpg"><img alt="Отвори USB-C і HDMI, показані червоним крізь передню стінку" src="screenshots/step-front-cut-light.jpg"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-ports-dark.jpg"><img alt="Корпус з вирізами під порти" src="screenshots/step-ports-light.jpg"></picture> |
+| **11. Кришка.** Друге тіло з вентиляцією та гравірованим написом. | **12. Експорт.** STL або 3MF у міліметрах, готові для слайсера. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-lid-dark.jpg"><img alt="Готовий корпус, поруч кришка" src="screenshots/step-lid-light.jpg"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/step-export-dark.jpg"><img alt="Діалог експорту з форматом і якістю" src="screenshots/step-export-light.jpg"></picture> |
 
 ## Можливості
@@ -56,18 +60,18 @@ Kovadlo - безкоштовний параметричний 3D CAD для ам
 Kovadlo має MCP-сервер: Claude Code та інші MCP-клієнти будують моделі тими самими командами, що й інтерфейс.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ai-plate-dark.jpg">
-  <img alt="Пластина з отвором і заокругленими ребрами, побудована Claude Code" src="screenshots/ai-plate-light.jpg">
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/ai-stand-dark.jpg">
+  <img alt="Підставка для смартфона з бортиком і пазом для кабелю, побудована Claude Code" src="screenshots/ai-stand-light.jpg">
 </picture>
 
 1. Встановіть Node.js 20 або новіший.
 2. У теці, де лежатимуть ваші моделі, виконайте:
 
    ```bash
-   claude mcp add kovadlo -- npx -y "https://kovadlo.pro/mcp/kovadlo-mcp-1.60.9.tgz"
+   claude mcp add kovadlo -- npx -y "https://kovadlo.pro/mcp/kovadlo-mcp-1.60.10.tgz"
    ```
 
-3. Запустіть Claude Code у цій теці, перевірте сервер командою `/mcp` і попросіть деталь, наприклад: *Зроби пластину 40 × 20 × 10 мм з отвором 8 мм посередині, заокругли верхні ребра на 1 мм і експортуй у STL.*
+3. Запустіть Claude Code у цій теці, перевірте сервер командою `/mcp` і попросіть деталь, наприклад: *Зроби підставку для смартфона шириною 70 мм: спинка з нахилом 70°, бортик спереду 12 мм і паз під зарядний кабель. Експортуй у STL.*
 
 Сервер читає та записує файли лише в цій теці.
 

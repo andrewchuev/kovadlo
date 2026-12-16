@@ -4,7 +4,7 @@
 
 [English](README.md) · **Українська** · [Русский](README.ru.md)
 
-[**Відкрити Kovadlo**](https://kovadlo.pro/app/) · [Сайт](https://kovadlo.pro/uk/) · [Історія змін](CHANGELOG.md) · версія 1.62.0
+[**Відкрити Kovadlo**](https://kovadlo.pro/app/) · [Сайт](https://kovadlo.pro/uk/) · [Історія змін](CHANGELOG.md) · версія 1.62.8
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/hero-dark.jpg">
@@ -68,7 +68,7 @@ Kovadlo має MCP-сервер: Claude Code та інші MCP-клієнти б
 2. У теці, де лежатимуть ваші моделі, виконайте:
 
    ```bash
-   claude mcp add kovadlo -- npx -y "https://kovadlo.pro/mcp/kovadlo-mcp-1.62.0.tgz"
+   claude mcp add kovadlo -- npx -y "https://kovadlo.pro/mcp/kovadlo-mcp-1.62.8.tgz"
    ```
 
 3. Запустіть Claude Code у цій теці, перевірте сервер командою `/mcp` і попросіть деталь, наприклад: *Зроби підставку для смартфона шириною 70 мм: спинка з нахилом 70°, бортик спереду 12 мм і паз під зарядний кабель. Експортуй у STL.*

@@ -2,6 +2,15 @@
 
 User-facing changes of [Kovadlo](https://kovadlo.pro), by published version. The history starts with 1.60.9; a version number can skip ahead when several updates go live together.
 
+## [1.62.8] - 2026-12-16
+
+- Sketches: Vertical and Horizontal turn a line onto the axis, keeping its length, instead of collapsing it to a point; a fixed line stays in place.
+- Sketches: Fix pins only what the other constraints still leave free.
+- Sketches: an angle dimension turns a leaning strip and keeps the lengths of its lines.
+- Extrude from a sketch keeps Join when the arrow is turned into the body.
+- Mirror and both patterns start on the last join, cut or hole, and skip steps that failed.
+- Revolve starts as Join when the project already has a body.
+
 ## [1.62.0] - 2026-12-16
 
 - Sketches: the first point of a shape can be placed at typed X and Y coordinates.

@@ -4,7 +4,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · **Русский**
 
-[**Открыть Kovadlo**](https://kovadlo.pro/app/) · [Сайт](https://kovadlo.pro/ru/) · [История изменений](CHANGELOG.md) · версия 1.75.24
+[**Открыть Kovadlo**](https://kovadlo.pro/app/) · [Сайт](https://kovadlo.pro/ru/) · [История изменений](CHANGELOG.md) · версия 1.75.39
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/hero-dark.jpg">
@@ -68,7 +68,7 @@ Kovadlo - бесплатный параметрический 3D CAD для лю
 2. В папке, где будут лежать ваши модели, выполните:
 
    ```bash
-   claude mcp add kovadlo -- npx -y "https://kovadlo.pro/mcp/kovadlo-mcp-1.75.24.tgz"
+   claude mcp add kovadlo -- npx -y "https://kovadlo.pro/mcp/kovadlo-mcp-1.75.39.tgz"
    ```
 
 3. Запустите Claude Code в этой папке, проверьте сервер командой `/mcp` и попросите деталь, например: *Сделай подставку для смартфона шириной 70 мм: спинка с наклоном 70°, бортик спереди 12 мм и паз под зарядный кабель. Экспортируй в STL.*

@@ -2,6 +2,42 @@
 
 User-facing changes of [Kovadlo](https://kovadlo.pro), by published version. The history starts with 1.60.9; a version number can skip ahead when several updates go live together.
 
+## [1.75.39] - 2026-12-29
+
+**Modeling**
+
+- A revolve of the circle a body was extruded from now cuts, joins or intersects that body correctly. Before, the body could stay whole or disappear without an error. In the rare cases that still cannot be built, the revolve says so.
+- A ring-shaped cavity inside a body, such as a circle revolved by 360 degrees as a cut, is now in the exported STL and 3MF files and in the view. Before, the part was exported and printed without its cavity, with no warning. Intersecting with such a ring shows the ring instead of nothing, several rings can be cut at once, and a body with such a cavity can be cut, joined and split further.
+- Undo and redo while a tool is open, or opening another tool or a sketch over it, put the pick filter (bodies, faces, edges) back to what you had chosen.
+- Editing an extrude of a face no longer switches it between Join and Cut by itself when the distance changes sign.
+- Editing a fillet, chamfer or shell keeps the edges and faces it has when you add another one after a failed calculation, and takes your clicks again after you reopen it from the tree.
+- Deleting the feature you are editing closes its panel. Deleting, moving or suppressing another feature meanwhile leaves the panel open with the edges and faces you picked, and OK no longer undoes a rename or Suppress made in the tree.
+- A fillet or chamfer that is too large, or a size you only tried, no longer leaves traces in the body: whatever you build next comes out as if it had never been tried.
+- A fillet, chamfer or shell that stops the calculation can be repaired by picking other edges or faces, not only by its size.
+- OK of a feature opened again right after an undo waits for the restored model, so it no longer drops edges that are about to come back.
+- An extrude of faces keeps the faces it pulls while the feature that has them is suppressed. When a face is really gone, the panel says so.
+- An extrude of faces "To object" outlines the face it runs to and no longer mixes it up with the faces it pulls.
+- A shell whose open face no longer exists can be repaired by clicking another face. Likewise a combine, move, mirror, pattern or hole whose body, feature or sketch point is gone: tick another one.
+- A project changed on another device no longer opens anew over what you are doing: an open sketch with a shape half drawn or an SVG drawing being placed, a name being typed in the tree, a tool's panel or a dialog. The new version waits until you finish.
+
+**Keyboard**
+
+- Closing a tool's panel, finishing a sketch or answering a message by keyboard keeps your place: the focus goes back to the button or row the tool was opened from, or to the 3D view. Before, the focus was lost.
+
+**Accounts and sync**
+
+- A project no longer shows "Conflict" with itself when the page was closed or the connection dropped while it uploaded, for example right after "Keep both". Such conflicts from before clear on the next sync, unless the project was edited since. A project changed on two devices still asks which version to keep.
+- A project deleted right after such an interrupted upload stays deleted; before, it could come back.
+- Deleting a project that shows "Conflict" brings back the version saved on your other device. Before, the project was gone on this device, stayed in your account, and later changes to it never arrived here.
+- Signing in to another account while a project was still uploading for the first one no longer removes that project from the device. It stays there, and only you decide whether to upload it to the second account.
+- An upload or a delete made for one account is refused when another account has signed in meanwhile, so it can no longer change that account's projects.
+- On the projects page, pointing at a project's sync state now explains it; before, only the project's name appeared.
+- One project the server cannot give or take right now no longer stops the sync of all the others. One with a newer version in your account keeps the version on this device, shows "Syncing" with an explanation on hover, and arrives as soon as the server answers for it.
+- A project saved by a newer Kovadlo with something this version does not know shows "Needs update" instead of "Synced", or instead of being left out without a word. It opens after the update.
+- After such an update, a copy that was only on this device is compared with the one in your account instead of being replaced by it.
+- "Take theirs" no longer removes your version when the other one has been deleted meanwhile: the project stays on this device.
+- Signing out with "Remove projects from this device" keeps projects with changes that could not be uploaded because they wait for an update or were refused.
+
 ## [1.75.24] - 2026-12-27
 
 **Documentation**

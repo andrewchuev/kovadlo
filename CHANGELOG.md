@@ -2,6 +2,31 @@
 
 User-facing changes of [Kovadlo](https://kovadlo.pro), by published version. The history starts with 1.60.9; a version number can skip ahead when several updates go live together.
 
+## [1.75.47] - 2026-12-30
+
+**Modeling**
+
+- A chamfer of an edge that ends where two fillets meet now builds at either end of the edge, and with such fillets at both ends. Before, most distances failed, depending on how the edge had been drawn. When the distance is too large, the largest one that works is usually offered.
+- A chamfer between two large fillets now also builds in a body with hundreds of faces, such as a plate with many holes.
+- A chamfer beside fillets no longer fails because it is small for the size of the part, or because it runs round the part to the other end of the same fillet.
+- Joining a ring (a circle revolved by 360 degrees) to the body extruded from the same circle no longer hangs for minutes with some sizes: it builds in about a second.
+- Revolving a sketch with several profiles by 360 degrees as a cut no longer fails because one of the rings does not touch the body at all.
+- Joining a sketch to more than a hundred separate bodies at once, such as a pattern of lettering, takes about half a minute instead of more than two.
+- A sketch with hundreds of holes, one of them touching the rim or almost touching it, now builds in a few seconds. Before, the calculation ran out of memory.
+- Holes of a sketch that cross each other are now cut in seconds. Before, a row of 60 overlapping circles took 40 seconds, and longer ones ran out of time. Patterns of 37 to 60 plain round holes turned by a fraction of a degree each, which were refused, now build in about half a minute or longer.
+- The volume shown for a body cut by a ring-shaped wall is now exact where a flat face crosses the ring. Before, it could be a few hundredths of a percent off, although the body itself was right.
+- Revolving a circle by 360 degrees through the body extruded from the same circle no longer fails in some rare positions.
+- Joining, cutting or intersecting bodies that lie a tiny fraction of a millimetre off each other fails less often.
+
+**Projects and sync**
+
+- A change the browser could not store, for example because its storage was full, is no longer lost when a version from another device arrives. Kovadlo tries to save it again by itself, asks which version to keep if both changed, and the browser warns before you close the page.
+
+**Interface**
+
+- The hint of a toolbar or sidebar button no longer stays on the screen after the pointer has passed quickly over the button.
+- In a narrow window a message no longer covers Cancel and OK of the open panel.
+
 ## [1.75.39] - 2026-12-29
 
 **Modeling**

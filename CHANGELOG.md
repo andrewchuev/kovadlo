@@ -2,6 +2,28 @@
 
 User-facing changes of [Kovadlo](https://kovadlo.pro), by published version. The history starts with 1.60.9; a version number can skip ahead when several updates go live together.
 
+## [1.75.53] - 2026-12-30
+
+**Modeling**
+
+- Copies of a "Through all" hole now go on to the far side of the part, also when a circular pattern or a mirror turns them. Before, a turned copy could stop inside the part. This holds for simple, counterbored and countersunk holes. **Saved models change:** a model with copies that stopped inside the part opens with those copies going through; other holes and copies stay as they were.
+- A shell that lost one of its open faces and still has others can be repaired with one button: "Forget lost faces" beside the message drops the missing ones and keeps the rest. Nothing changes until you press OK.
+- When the face a hole feature was on no longer exists, a click on another flat face moves all its holes there with their positions and sizes. Before, every hole had to be removed from the list first.
+- The face an extrude "To object" runs to now has a dashed outline, so it cannot be taken for the face being pulled on a body of any colour.
+
+**Projects and sync**
+
+- A change made just before leaving a project is no longer lost when the project was also changed in another tab or on another device. The project stays open and asks which version to keep. Before, your change disappeared without a message.
+- When a project was changed on two devices or in two tabs, the buttons that choose a version now wait while a tool, a sketch or a dialog is open, and say so. Before, "Keep both", "Take theirs" and "Load their version" dropped what you had open.
+- A device that was away for more than 90 days can no longer mistake a project that was deleted and made again for the one it knew: it downloads the new version, or asks which one to keep when it has changes of its own.
+- Projects that arrive from another device while the Projects page is open no longer push the cards aside. A "Show new" button beside the sorting puts them in.
+
+**Interface**
+
+- Controls stay where they are when data arrives, so a click made at that moment is not lost. In Settings, the account and the error reports are now at the end of the page. In the command menu (Ctrl+K), the actions appear together with the recent projects.
+- The message about a project changed in another tab or on another device is now a card over the bottom of the model instead of a bar that pushed the whole workspace down.
+- In the export window, a warning about the size or an error takes the place of the hint under the quality, and the window keeps its height.
+
 ## [1.75.47] - 2026-12-30
 
 **Modeling**

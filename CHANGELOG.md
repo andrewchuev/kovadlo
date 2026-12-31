@@ -2,6 +2,17 @@
 
 User-facing changes of [Kovadlo](https://kovadlo.pro), by published version. The history starts with 1.60.9; a version number can skip ahead when several updates go live together.
 
+## [1.76.3] - 2026-12-31
+
+**Sketch**
+
+- Project: a double-click on an edge takes the whole closed loop it belongs to, for example the inner edge of the walls of an open box, ready for a lid. A single click still takes one edge. The hint beside the pointer says so, and long hints there now wrap onto several lines.
+- Offset works on projected edges that lie above each other. Before, a second click on the same place also projected the edge of the box's floor under the rim; the two showed as one line, and Offset then took a single line or said the distance did not fit. Project no longer adds an edge that shows as a curve already projected, and Offset copes with sketches that have such doubles.
+- Offset starts with the curves you selected before it when they form one outline: only the side is left to click.
+- An offset of projected edges stays on its side when the model is resized. Before, when an edge moved further than the offset distance, the copy could jump to the other side of it without a message: a lid drawn 2 mm clear of the walls ended up overlapping one. **Saved models change:** a model that shows such a jump opens with the offset back on its side, unless its sketch was edited after the jump; other models stay as they were.
+- An offset of an outline with rounded corners follows a box made much longer, wider or smaller. Before, the sketch failed with a message about too many constraints.
+- Offset works on an outline whose side is made of several edges on one straight line, for example the outline of two boxes standing side by side. The copy of such a side is one line. Before, the sketch showed an error. An inward offset is also no longer refused when such a side ends in an edge shorter than the offset distance. An offset saved with that error keeps it: delete the copy and offset the outline again.
+
 ## [1.75.53] - 2026-12-30
 
 **Modeling**
